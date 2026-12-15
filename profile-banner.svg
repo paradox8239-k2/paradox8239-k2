@@ -1,0 +1,57 @@
+<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0c10" />
+      <stop offset="100%" stop-color="#12161d" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .name { fill: #f0f6fc; font: 400 44px Georgia, 'Times New Roman', serif; letter-spacing: 6px; }
+    .sub { fill: #8b949e; font: 11px 'SF Mono', Consolas, monospace; letter-spacing: 2.5px; }
+    .tag { fill: #6e7681; font: 10px 'SF Mono', Consolas, monospace; letter-spacing: 2px; }
+  </style>
+
+  
+  <rect x="1" y="1" width="898" height="208" rx="12" fill="url(#sky)" stroke="#21262d" stroke-width="1.2" />
+
+  
+  <circle cx="540" cy="42" r="1" fill="#8b949e" opacity="0.6" />
+  <circle cx="620" cy="70" r="1.2" fill="#c9d1d9" opacity="0.5" />
+  <circle cx="685" cy="34" r="1" fill="#8b949e" opacity="0.7" />
+  <circle cx="845" cy="60" r="1.1" fill="#c9d1d9" opacity="0.5" />
+  <circle cx="480" cy="65" r="0.9" fill="#8b949e" opacity="0.4" />
+
+  
+  <circle cx="760" cy="76" r="56" fill="url(#moonGlow)" />
+  <path d="M772 48 A28 28 0 1 0 772 104 A22 22 0 1 1 772 48 Z" fill="#e6edf3" />
+
+  
+  <g fill="#161b22">
+    <rect x="20" y="155" width="38" height="54" />
+    <rect x="66" y="140" width="46" height="69" />
+    <rect x="122" y="160" width="32" height="49" />
+    <rect x="164" y="132" width="52" height="77" />
+    <rect x="228" y="150" width="40" height="59" />
+    <rect x="278" y="142" width="44" height="67" />
+    <rect x="334" y="162" width="36" height="47" />
+    <rect x="380" y="136" width="54" height="73" />
+    <rect x="444" y="152" width="42" height="57" />
+    <rect x="498" y="145" width="48" height="64" />
+    <rect x="556" y="158" width="36" height="51" />
+    <rect x="602" y="138" width="50" height="71" />
+    <rect x="662" y="150" width="44" height="59" />
+    <rect x="716" y="142" width="52" height="67" />
+    <rect x="778" y="156" width="42" height="53" />
+    <rect x="830" y="146" width="48" height="63" />
+  </g>
+
+  
+  <text x="48" y="96" class="name">PARADOX</text>
+  <text x="50" y="122" class="sub">DEVELOPER  ·  BUILDER  ·  OPEN SOURCE CONTRIBUTOR</text>
+  <text x="50" y="144" class="tag">CRAFTING DISCORD BOTS &amp; MINIMALIST WEB EXPERIENCES</text>
+</svg>
