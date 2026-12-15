@@ -22,7 +22,7 @@ html
 
   <!-- Dynamic Koi (appears once the Action runs) -->
   <p>
-    <img src="./koi/koi.gif" width="220" alt="Git Koi" />
+    <img src="./koi/koi.gif" width="400" alt="Git Koi" />
   </p>
 
   <!-- Monochrome Badges -->
