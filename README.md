@@ -10,9 +10,9 @@ html
 
   <!-- Hero Banner -->
   <p>
-    <img src="./profile-banner.svg" width="98%" alt="Profile Banner" />
+    <img src="./profile-banner.svg?v=2" width="98%" alt="Profile Banner" />
   </p>
-
+  
   <!-- Live Build Pipeline -->
   <p>
     <img src="./build-status.svg" width="98%" alt="Build Status" />
