@@ -22,7 +22,7 @@ html
 
 <!-- Dynamic Koi -->
   <p>
-    <img src="./koi/koi.gif" width="450" alt="Git Koi" />
+    <img src="./koi/koi.gif" width="256" alt="Git Koi" />
   </p>
 
   <!-- Crisp Monochrome Badges -->
