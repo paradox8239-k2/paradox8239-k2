@@ -11,7 +11,7 @@
 
 <img src="./build-status.svg" width="860" alt="Animated Discord Multi-Server App build status showing bot, tickets, database, and deployment stages" />
 
-<img src="koi/koi.gif?v=2" width="256" alt="My koi" />
+<img src="koi/koi.gif?v=3" width="256" alt="My koi" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-website-0d0d0d?style=for-the-badge&logo=vercel&logoColor=white)](https://paradox8239-k2.github.io)
 [![Discord](https://img.shields.io/badge/Discord-Profile-0d0d0d?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1245270975407194175)
