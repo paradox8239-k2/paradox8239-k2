@@ -2,26 +2,36 @@ name: Koi
 
 on:
   schedule:
-    # Just after midnight UTC, so the koi shows the day that just ended.
-    - cron: "20 0 * * *"
+    - cron: "15 0 * * *"
   workflow_dispatch:
   push:
-    paths: [.github/workflows/koi.yml]
+    paths:
+      - ".github/workflows/koi.yml"
 
 permissions:
   contents: write
-
-concurrency: koi
 
 jobs:
   koi:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: yalongwastaken/git-koi@v1
+
+      - name: Generate koi
+        uses: yalongwastaken/git-koi@v1
         with:
           body: white
+          size: 256x256
+          scale: "2"
           output-dir: koi
+
+      - name: Zoom into koi (crop empty margins)
+        shell: bash
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq gifsicle
+          gifsicle --unoptimize --crop 106,106+300x300 -O3 koi/koi.gif -o koi/koi-zoomed.gif
+          mv koi/koi-zoomed.gif koi/koi.gif
+
       - name: Commit the koi if it changed
         shell: bash
         run: |
@@ -32,5 +42,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update koi"
-          git push
+          git commit --quiet --message "koi: draw the day's koi"
+          git push --quiet
+
