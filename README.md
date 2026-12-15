@@ -20,20 +20,15 @@ html
 
   <br />
 
-  <!-- Dynamic Koi (appears once the Action runs) -->
+<!-- Dynamic Koi -->
   <p>
-    <img src="./koi/koi.gif" width="400" alt="Git Koi" />
+    <img src="./koi/koi.gif" width="450" alt="Git Koi" />
   </p>
 
-  <!-- Monochrome Badges -->
+  <!-- Crisp Monochrome Badges -->
   <p>
-    <a href="https://paradox8239-k2.github.io">
-      <img src="https://img.shields.io/badge/PORTFOLIO-WEBSITE-0d1117?style=for-the-badge&labelColor=24292e&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    &nbsp;
-    <a href="https://discord.com/users/1245270975407194175">
-      <img src="https://img.shields.io/badge/DISCORD-PROFILE-0d1117?style=for-the-badge&labelColor=24292e&logo=discord&logoColor=white" alt="Discord" />
-    </a>
+    <a href="https://paradox8239-k2.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-WEBSITE-05070a?style=for-the-badge&labelColor=555555&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://discord.com/users/1245270975407194175"><img src="https://img.shields.io/badge/DISCORD-PROFILE-05070a?style=for-the-badge&labelColor=555555&logo=discord&logoColor=white" alt="Discord" /></a>
   </p>
 
 </div>
