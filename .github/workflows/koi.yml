@@ -25,13 +25,6 @@ jobs:
           scale: "2"
           output-dir: koi
 
-      - name: Zoom into koi (crop empty margins)
-        shell: bash
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq gifsicle
-          gifsicle --unoptimize --crop 106,106+300x300 -O3 koi/koi.gif -o koi/koi-zoomed.gif
-          mv koi/koi-zoomed.gif koi/koi.gif
-
       - name: Commit the koi if it changed
         shell: bash
         run: |
@@ -44,4 +37,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit --quiet --message "koi: draw the day's koi"
           git push --quiet
-
