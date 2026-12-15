@@ -1,0 +1,42 @@
+<svg width="900" height="86" viewBox="0 0 900 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.2; }
+    .eyebrow { fill: #6e7681; font: 9px 'SF Mono', Consolas, monospace; letter-spacing: 2px; }
+    .proj { fill: #e6edf3; font: bold 14px 'SF Mono', Consolas, monospace; letter-spacing: 1.5px; }
+    .desc { fill: #8b949e; font: 9.5px 'SF Mono', Consolas, monospace; letter-spacing: 1px; }
+    .step { fill: #8b949e; font: 9px 'SF Mono', Consolas, monospace; letter-spacing: 1px; }
+    .activeText { fill: #c9d1d9; font: 10px 'SF Mono', Consolas, monospace; letter-spacing: 1.5px; }
+    .pulse { animation: blink 2s ease-in-out infinite; }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="84" rx="10" class="bg" />
+
+  
+  <line x1="28" y1="24" x2="48" y2="24" stroke="#484f58" stroke-width="1.2" />
+  <text x="56" y="27" class="eyebrow">LIVE BUILD</text>
+  <text x="28" y="48" class="proj">DISCORD MULTI-SERVER APP</text>
+  <text x="28" y="65" class="desc">TICKET SYSTEMS  ·  AUTOMATION TOOLS</text>
+
+  
+  <line x1="390" y1="42" x2="720" y2="42" stroke="#30363d" stroke-width="1.5" />
+
+  <circle cx="390" cy="42" r="4" fill="#e6edf3" />
+  <text x="380" y="62" class="step">BOT</text>
+
+  <circle cx="500" cy="42" r="4" fill="#e6edf3" />
+  <text x="480" y="62" class="step">TICKETS</text>
+
+  <circle cx="610" cy="42" r="4" fill="#e6edf3" />
+  <text x="586" y="62" class="step">DATABASE</text>
+
+  <circle cx="720" cy="42" r="4" fill="#484f58" stroke="#8b949e" stroke-width="1.2" />
+  <text x="702" y="62" class="step">DEPLOY</text>
+
+  
+  <circle cx="804" cy="42" r="3.5" fill="#e6edf3" class="pulse" />
+  <text x="816" y="45.5" class="activeText">ACTIVE</text>
+</svg>
