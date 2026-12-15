@@ -1,0 +1,49 @@
+<svg width="440" height="340" viewBox="0 0 440 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.2; }
+    .header { fill: #161b22; }
+    .title { fill: #8b949e; font: 11px 'SF Mono', Consolas, monospace; }
+    .prompt { fill: #e6edf3; font: bold 12px 'SF Mono', Consolas, monospace; }
+    .key { fill: #c9d1d9; font: bold 11px 'SF Mono', Consolas, monospace; }
+    .val { fill: #8b949e; font: 11px 'SF Mono', Consolas, monospace; }
+    .sec { fill: #6e7681; font: 11px 'SF Mono', Consolas, monospace; }
+  </style>
+
+  <rect x="1" y="1" width="438" height="338" rx="10" class="bg" />
+  <path d="M1 11C1 5.477 5.477 1 11 1H429C434.523 1 439 5.477 439 11V32H1V11Z" class="header" />
+  <line x1="1" y1="32" x2="439" y2="32" stroke="#21262d" stroke-width="1" />
+
+  <circle cx="18" cy="16.5" r="4.5" fill="#30363d" />
+  <circle cx="33" cy="16.5" r="4.5" fill="#484f58" />
+  <circle cx="48" cy="16.5" r="4.5" fill="#6e7681" />
+  <text x="135" y="20" class="title">paradox8239-k2@github: ~$ neofetch</text>
+
+  <text x="20" y="60" class="prompt">paradox8239-k2@github</text>
+
+  <text x="20" y="84" class="key">Now</text>
+  <text x="105" y="84" class="val">Building multi-server Discord apps</text>
+
+  <text x="20" y="102" class="key">Also</text>
+  <text x="105" y="102" class="val">Frontend web apps &amp; OSS PRs</text>
+
+  <text x="20" y="120" class="key">Loc</text>
+  <text x="105" y="120" class="val">India</text>
+
+  <text x="20" y="152" class="sec">- Stack</text>
+  <text x="20" y="172" class="key">Languages</text>
+  <text x="105" y="172" class="val">Python, JavaScript, HTML/CSS</text>
+
+  <text x="20" y="190" class="key">Frontend</text>
+  <text x="105" y="190" class="val">React, Tailwind CSS</text>
+
+  <text x="20" y="208" class="key">Bots</text>
+  <text x="105" y="208" class="val">discord.py, ticket &amp; economy systems</text>
+
+  <text x="20" y="226" class="key">Tools</text>
+  <text x="105" y="226" class="val">Git, GitHub, VS Code</text>
+
+  <text x="20" y="258" class="sec">- Highlights</text>
+  <text x="20" y="278" class="val">• Multi-server Discord ticket &amp; admin bots</text>
+  <text x="20" y="296" class="val">• Hacktoberfest winner &amp; OSS contributor</text>
+  <text x="20" y="314" class="val">• Clean, minimalist UI &amp; bot automation</text>
+</svg>
